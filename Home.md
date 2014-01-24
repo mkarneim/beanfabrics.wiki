@@ -1,1 +1,1 @@
-Welcome to the beanfabrics wiki!
+Currently the wiki pages are hosted at [www.beanfabrics.org](http://www.beanfabrics.org).
