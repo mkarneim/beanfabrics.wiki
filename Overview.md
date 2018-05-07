@@ -68,8 +68,8 @@ public class HelloWorld {
     TextPM mytext = new TextPM();
     mytext.setText("Hello, world!");
 
-    // Define the binding between view and presentation model
-    textfield.setPresentationModel(mytext); // <- this binds the textfield statically to the model
+    // Define the binding between view and presentation model    
+    textfield.setPresentationModel(mytext);
 
     // Show GUI
     dlg.addWindowListener(new WindowAdapter() {
