@@ -17,7 +17,7 @@ Beanfabrics provides
 ## How does it work? 
 Using Beanfabrics in an application architecture leads to the division of the **presentation tier** into two separate layers: the _presentation view_ and the _presentation model_: 
 
-![Multi-tier-architecture.png](http://mkarneim.github.io/beanfabrics-javadocs/images/logo135x135_2.png)
+<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/link-break.png" alt="Multi-tier-architecture.png" width="100" height="100"/>
 
  These layers have the following responsibilities: 
 
@@ -42,7 +42,7 @@ The following section shows some small samples with Beanfabrics features in acti
 ## A Hello world program 
 This is the Beanfabrics "Hello world" program. It demonstrates the cooperation of the presentation view and the presentation model. 
 
-![Helloworld.png](http://mkarneim.github.io/beanfabrics-javadocs/images/logo135x135_2.png)
+<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/link-break.png" alt="Helloworld.png" width="100" height="100"/>
 
  
 ```java
@@ -81,7 +81,7 @@ TODO include HelloWorld3/1
 ## Creating an editable table 
 This sample shows how to create a table and a corresponding presentation model. 
 
-![ContactBrowserDialog.png](http://mkarneim.github.io/beanfabrics-javadocs/images/logo135x135_2.png)
+<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/link-break.png" alt="ContactBrowserDialog.png" width="100" height="100"/>
 
  
 ```java
@@ -98,7 +98,7 @@ TODO include ContactBrowserDialog
 ## Creating a Master-Detail-View 
 This sample shows how to create a Master-Detail-View with a table as the master view and a text area as the detail view. The text area shows some information about the row that is selected in the table. 
 
-![EmailBrowserFrame.png](http://mkarneim.github.io/beanfabrics-javadocs/images/logo135x135_2.png)
+<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/link-break.png" alt="EmailBrowserFrame.png" width="100" height="100"/>
 
  
 ```java
@@ -118,7 +118,7 @@ The master-detail-functionality is implemented mainly by the [@OnChange](http://
 ## Creating an input form with validation 
 This sample shows how to add some validation rules to a presentation model. 
 
-![EmailComposerDialog.png](http://mkarneim.github.io/beanfabrics-javadocs/images/logo135x135_2.png)
+<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/link-break.png" alt="EmailComposerDialog.png" width="100" height="100"/>
 
  The screenshot shows a dialog for composing an email. The "Send" button is disabled because the "Recipients" field is not valid. In this case it is invalid because the value is empty but mandatory. 
 ```java
