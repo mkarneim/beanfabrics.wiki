@@ -31,9 +31,9 @@ These layers have the following responsibilities:
 ### The Presentation View 
 
 The Presentation View is formed by classes that establish the application's appearance. These are basic GUI controls that are combined into View components. 
-A View component is a mediator between a set of visual component (e.g. a Swing [JTextField|JTextField](https://docs.oracle.com/javase/7/docs/api/javax/swing/JTextField|JTextField.html) or a SWT [Text](https://help.eclipse.org/oxygen/topic/org.eclipse.platform.doc.isv/reference/api/org/eclipse/swt/widgets/Text.html)) and an applicable **presentation model** component (e.g. a TextPM). It attaches itself as a change listener to both sides and synchronizes their state. By implementing the [View>](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/View.html) interface a view component declares it's appropriate model type and must implement accessor methods for setting and getting it.
+A View component is a mediator between a set of visual component (e.g. a Swing [JTextField](https://docs.oracle.com/javase/7/docs/api/javax/swing/JTextField.html) or a SWT [Text](https://help.eclipse.org/oxygen/topic/org.eclipse.platform.doc.isv/reference/api/org/eclipse/swt/widgets/Text.html)) and an applicable **presentation model** component (e.g. a TextPM). It attaches itself as a change listener to both sides and synchronizes their state. By implementing the [View<M extends PresentationModel>](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/View.html) interface a view component declares it's appropriate model type and must implement accessor methods for setting and getting it.
 
-Beanfabrics includes a simple framework for creating custom view components from scratch or by combination of existing ones. The package [org.beanfabrics.swing](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/swing/package-summary.html) provides a palette of basic view components for nearly all Swing components. And [org.beanfabrics.swt](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/swt/package-summary.html) is an experimental package with a small set of view components for SWT controls.
+Beanfabrics includes a simple framework for creating custom view components from scratch or by combination of existing ones. The package {{apipackage|org/beanfabrics/swing|org.beanfabrics.swing}} provides a palette of basic view components for nearly all Swing components. And {{apipackage|org/beanfabrics/swt|org.beanfabrics.swt}} is an experimental package with a small set of view components for SWT controls.
 
 Examples of view components:
 * the [BnTextField](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/swing/BnTextField.html) mediates between a JTextField and an [ITextPM](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/model/ITextPM.html)
@@ -51,10 +51,14 @@ Beanfabrics comes with a set of prefabricated PM components. Some examples of PM
 * the [TextPM](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/model/TextPM.html) holds String data
 * the [IntegerPM](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/model/IntegerPM.html) holds an integer value with conversions to int, long, BigInteger, etc
 * the [DatePM](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/model/DatePM.html) holds a Java Date
-* the [ListPM](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/model/ListPM.html) is a dynamic sequence of other PM components
+* the [IListPM](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/model/ListPM.html) is a dynamic sequence of other PM components
 * the [MapPM](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/model/MapPM.html) is a dynamic dictionary that maps custom key objects to PM components
 
-# Feature samples 
+<div style="min-height:50px;">
+
+</div>
+
+# Feature samples  
 
 The following section shows some small samples with Beanfabrics features in action.
 
@@ -287,7 +291,7 @@ public class ContactBrowserDialog extends JDialog {
 ```
 
 
-The code above illustrates that you can bind the [BnTable](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/swing/table/BnTable.html) component to a presentation model of the type [ListPM](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/model/ListPM.html).
+The code above illustrates that you can bind the [BnTable](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/swing/table/BnTable.html) component to a presentation model of the type [IListPM](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/model/ListPM.html).
 The element type of this 
 `ListPM`
  is 
@@ -434,7 +438,7 @@ public class EmailBrowserFrame extends JFrame {
 
 ### @OnChange Annotation 
 
-The master-detail-functionality is implemented mainly by the [@OnChange](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/support/OnChange.html) annotation. By attaching it to any method of your presentation model you instruct the [PMManager](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/model/PMManager.html) to call it whenever a model change event happens, including selection changes of the [ListPM](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/model/ListPM.html). When 
+The master-detail-functionality is implemented mainly by the [@OnChange](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/support/OnChange.html) annotation. By attaching it to any method of your presentation model you instruct the [PMManager](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/model/PMManager.html) to call it whenever a model change event happens, including selection changes of the [IListPM](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/model/ListPM.html). When 
 `updateSelectedEmail`
  is called, it gets the first selected list element and assigns it to the 
 `selectedEmail`
@@ -630,5 +634,5 @@ The code above contains two examples:
 1. "canSend" is a validation rule that contributes to the validation state of the "send" operation.
 1. "containsValidListOfEmailAddresses" contributes to the validation state of the RecipientsPM.
 
-# See Also 
+# See Also  
 * The [[tutorial]] provides a step-by-step tutorial for using the Beanfabrics framework.
