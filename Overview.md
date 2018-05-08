@@ -24,16 +24,16 @@ The [Beanfabrics presentation slides](http://code.google.com/p/beanfabrics/wiki/
 
 Using Beanfabrics in an application architecture leads to the division of the **presentation tier** into two separate layers: the _presentation view_ and the _presentation model_:
 
-<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/Multi-tier-architecture.png" alt="TODO include Multi-tier-architecture.png !!!" width="600"/>
+<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/Multi-tier-architecture.png" alt="---!!!--- TODO include Multi-tier-architecture.png ---!!!---" width="600"/>
 
 These layers have the following responsibilities: 
 
 ### The Presentation View 
 
 The Presentation View is formed by classes that establish the application's appearance. These are basic GUI controls that are combined into View components. 
-A View component is a mediator between a set of visual component (e.g. a Swing [JTextField](https://docs.oracle.com/javase/7/docs/api/javax/swing/JTextField.html) or a SWT [Text](https://help.eclipse.org/oxygen/topic/org.eclipse.platform.doc.isv/reference/api/org/eclipse/swt/widgets/Text.html)) and an applicable **presentation model** component (e.g. a TextPM). It attaches itself as a change listener to both sides and synchronizes their state. By implementing the [View](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/View.html) interface a view component declares it's appropriate model type and must implement accessor methods for setting and getting it.
+A View component is a mediator between a set of visual component (e.g. a Swing [JTextField|JTextField](https://docs.oracle.com/javase/7/docs/api/javax/swing/JTextField|JTextField.html) or a SWT [Text](https://help.eclipse.org/oxygen/topic/org.eclipse.platform.doc.isv/reference/api/org/eclipse/swt/widgets/Text.html)) and an applicable **presentation model** component (e.g. a TextPM). It attaches itself as a change listener to both sides and synchronizes their state. By implementing the [View>](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/View.html) interface a view component declares it's appropriate model type and must implement accessor methods for setting and getting it.
 
-Beanfabrics includes a simple framework for creating custom view components from scratch or by combination of existing ones. The package {{apipackage|org/beanfabrics/swing|org.beanfabrics.swing}} provides a palette of basic view components for nearly all Swing components. And {{apipackage|org/beanfabrics/swt|org.beanfabrics.swt}} is an experimental package with a small set of view components for SWT controls.
+Beanfabrics includes a simple framework for creating custom view components from scratch or by combination of existing ones. The package [org.beanfabrics.swing](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/swing/package-summary.html) provides a palette of basic view components for nearly all Swing components. And [org.beanfabrics.swt](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/swt/package-summary.html) is an experimental package with a small set of view components for SWT controls.
 
 Examples of view components:
 * the [BnTextField](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/swing/BnTextField.html) mediates between a JTextField and an [ITextPM](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/model/ITextPM.html)
@@ -62,7 +62,7 @@ The following section shows some small samples with Beanfabrics features in acti
 
 This is the Beanfabrics "Hello world" program. It demonstrates the cooperation of the presentation view and the presentation model.
 
-<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/Helloworld.png" alt="TODO include Helloworld.png !!!" width="600"/>
+<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/Helloworld.png" alt="---!!!--- TODO include Helloworld.png ---!!!---" width="600"/>
 
 
 ```java
@@ -195,7 +195,7 @@ modelProvider.setPresentationModel(rootModel);
 
 This sample shows how to create a table and a corresponding presentation model.
 
-<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/ContactBrowserDialog.png" alt="TODO include ContactBrowserDialog.png !!!" width="600"/>
+<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/ContactBrowserDialog.png" alt="---!!!--- TODO include ContactBrowserDialog.png ---!!!---" width="600"/>
 
 
 ```java
@@ -301,7 +301,7 @@ You can configure the visible table structure by calling
 
 This sample shows how to create a Master-Detail-View with a table as the master view and a text area as the detail view. The text area shows some information about the row that is selected in the table.
 
-<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/EmailBrowserFrame.png" alt="TODO include EmailBrowserFrame.png !!!" width="600"/>
+<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/EmailBrowserFrame.png" alt="---!!!--- TODO include EmailBrowserFrame.png ---!!!---" width="600"/>
 
 
 ```java
@@ -446,7 +446,7 @@ The master-detail-functionality is implemented mainly by the [@OnChange](http://
 
 This sample shows how to add some validation rules to a presentation model.
 
-<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/EmailComposerDialog.png" alt="TODO include EmailComposerDialog.png !!!" width="600"/>
+<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/EmailComposerDialog.png" alt="---!!!--- TODO include EmailComposerDialog.png ---!!!---" width="600"/>
 
 The screenshot shows a dialog for composing an email. The "Send" button is disabled because the "Recipients" field is not valid. In this case it is invalid because the value is empty but mandatory.
 
