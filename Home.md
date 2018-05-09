@@ -435,7 +435,7 @@ The master-detail-functionality is implemented mainly by the [@OnChange](http://
 
 This sample shows how to add some validation rules to a presentation model.
 
-<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/EmailComposerDialog1.png" alt="---!!!--- TODO include EmailComposerDialog.png ---!!!---"/>
+<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/EmailComposerDialog.png" alt="---!!!--- TODO include EmailComposerDialog.png ---!!!---"/>
 
 The screenshot shows a dialog for composing an email. The "Send" button is disabled because the "Recipients" field is not valid. In this case it is invalid because the value is empty but mandatory.
 
