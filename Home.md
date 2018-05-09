@@ -62,7 +62,7 @@ Beanfabrics comes with a set of prefabricated PM components.
 
 </div>
 
-# Feature samples  
+# Feature Demos 
 
 The following section shows some small samples with Beanfabrics features in action.
 
