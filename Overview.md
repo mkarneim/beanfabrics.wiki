@@ -120,7 +120,7 @@ public class HelloWorld {
 
 ### Static binding vs. dynamic binding 
 
-In the class above the GUI compontent (textfield) is _statically_ bound to a presentation model (mytext) by using the <tt>setPresentationModel(...)</tt> method. The following snippet shows the relevant code:
+In the class above the GUI compontent (textfield) is _statically_ bound to a presentation model (mytext) by using the _setPresentationModel(...)_ method. The following snippet shows the relevant code:
 
 
 ```java
@@ -151,10 +151,10 @@ modelProvider.setPresentationModel(mytext);
 
 
 
-The significant difference between static and dynamic binding is the time of model assignment. Static binding assigns the model to the view exactly at that time when the <tt>setPresentationModel(...)</tt> method is called. Dynamic binding observes a specified <tt>Path</tt>. It is evaluated whenever a node changes. The view is assigned to whatever model the path points to, which can be any time after the binding has been configured.
+The significant difference between static and dynamic binding is the time of model assignment. Static binding assigns the model to the view exactly at that time when the _setPresentationModel(...)_ method is called. Dynamic binding observes a specified _Path_. It is evaluated whenever a node changes. The view is assigned to whatever model the path points to, which can be any time after the binding has been configured.
 
 #### So what are the benefits of dynamic binding? 
-* you can easily exchange the model without touching all bound GUI compontents manually, just by calling <tt>aProvider.setPresentationModel( aNewModel)</tt> again.
+* you can easily exchange the model without touching all bound GUI compontents manually, just by calling _aProvider.setPresentationModel( aNewModel)_ again.
 * you can bind a GUI component to any subnode of a given presentation model by specifying the relative [Path](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/Path.html) from the root PM to the subnode.
 
 The following modification of the previous example demonstrates how to dynamically bind a view component by using a relative [Path](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/Path.html):
@@ -284,8 +284,8 @@ public class ContactBrowserDialog extends JDialog {
 
 
 The code above illustrates that you can bind the [BnTable](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/swing/table/BnTable.html) component to a presentation model of the type [IListPM](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/model/ListPM.html).
-The element type of this <tt>ListPM</tt> is <tt>ContactPM</tt>, which is used as the row model for this table. For each element of the list a row is created in the table.
-You can configure the visible table structure by calling <tt>addColumn(Path pathToRowProperty, String columnHeader)</tt> for each column you are interested in.
+The element type of this _ListPM_ is _ContactPM_, which is used as the row model for this table. For each element of the list a row is created in the table.
+You can configure the visible table structure by calling _addColumn(Path pathToRowProperty, String columnHeader)_ for each column you are interested in.
 
 ## Creating a Master-Detail-View 
 
@@ -424,7 +424,7 @@ public class EmailBrowserFrame extends JFrame {
 
 ### @OnChange Annotation 
 
-The master-detail-functionality is implemented mainly by the [@OnChange](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/support/OnChange.html) annotation. By attaching it to any method of your presentation model you instruct the [PMManager](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/model/PMManager.html) to call it whenever a model change event happens, including selection changes of the [IListPM](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/model/ListPM.html). When <tt>updateSelectedEmail</tt> is called, it gets the first selected list element and assigns it to the <tt>selectedEmail</tt> property, which is part of the binding path of the text area. In order to inform the text area about the new reference we just call <tt>PropertySupport.get(this).refresh()</tt> which checks all properties of the model for changes, and in case, fires an change event. This makes sure that the text area contents will be updated with the contents of the selected email.
+The master-detail-functionality is implemented mainly by the [@OnChange](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/support/OnChange.html) annotation. By attaching it to any method of your presentation model you instruct the [PMManager](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/model/PMManager.html) to call it whenever a model change event happens, including selection changes of the [IListPM](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/model/ListPM.html). When _updateSelectedEmail_ is called, it gets the first selected list element and assigns it to the _selectedEmail_ property, which is part of the binding path of the text area. In order to inform the text area about the new reference we just call _PropertySupport.get(this).refresh()_ which checks all properties of the model for changes, and in case, fires an change event. This makes sure that the text area contents will be updated with the contents of the selected email.
 
 ## Creating an input form with validation 
 
@@ -569,7 +569,7 @@ public class EmailComposerDialog extends JDialog {
 ```
 
 
-Validation is a standard feature of Beanfabrics. Any presentation model can have a set of validation rules that define the model's validation state when evaluated. The evaluation occurs, when <tt>aModel.revalidate()</tt> is invoked. 
+Validation is a standard feature of Beanfabrics. Any presentation model can have a set of validation rules that define the model's validation state when evaluated. The evaluation occurs, when _aModel.revalidate()_ is invoked. 
 
 Beanfabrics invokes the validation automatically:
 * when this model or one of it's subnodes fires a change event
@@ -593,10 +593,10 @@ Other preconfigured rules can be obtained by choosing a certain model class like
 Of course you also can add custom valudation rules to any model. The rules are evaluated in the order they have been added to the model. When a rule indicates that the model is invalid, the evaluation stops.
 
 To add a custom validation rule you can either 
-* call <tt>aModel.getValidator().add( newRule)</tt> with <tt>newRule</tt> conforming to the [ValidationRule](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/validation/ValidationRule.html) interface
-* or use the <tt>@Validation</tt> annotation (aka tag).
+* call _aModel.getValidator().add( newRule)_ with _newRule_ conforming to the [ValidationRule](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/validation/ValidationRule.html) interface
+* or use the _@Validation_ annotation (aka tag).
 
-By tagging any <tt>boolean</tt> method with <tt>@Validation</tt> you instruct Beanfabrics to add it as a validation rule to the model, whereby returning "false" means that the model is invalid.
+By tagging any _boolean_ method with _@Validation_ you instruct Beanfabrics to add it as a validation rule to the model, whereby returning "false" means that the model is invalid.
 
 The code above contains two examples:
 1. "canSend" is a validation rule that contributes to the validation state of the "send" operation.
