@@ -18,7 +18,7 @@ To use the Beanfabrics framework you should have a good knowledge of Java progra
 In this tutorial we will create a **Directory Viewer** component.
 This is a component that lists the contents of a directory.
 
-This screenshot shows the final component how it looks like on Mac OS X.
+This screenshot shows the final component how it looks like on Windows.
 
 <img src="http://mkarneim.github.io/beanfabrics-javadocs/images/DirectoryViewer.png" alt="---!!!--- TODO include DirectoryViewer.png ---!!!---" />
 
