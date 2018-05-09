@@ -340,31 +340,28 @@ The following code does the graphical component layout:
 
 
 ```java
-// configure the table look                                                          
-tblEntries.setIntercellSpacing(new Dimension(0,0));                                
-tblEntries.setGridColor(Color.white);                                            
+// configure the table look                      
+tblEntries.setIntercellSpacing(new Dimension(0,0));
+tblEntries.setGridColor(Color.white);
 
-// then do the layout ...                                                                                                        
+// then do the layout ...
 
-setLayout( new BorderLayout());                                                    
+setLayout( new BorderLayout());
 
-JPanel headerPanel = new JPanel();                                                
-headerPanel.setLayout( new BorderLayout());                                        
-headerPanel.add(tfLocation, BorderLayout.CENTER);                                
-add(headerPanel, BorderLayout.NORTH);                                            
+JPanel headerPanel = new JPanel();
+headerPanel.setLayout( new BorderLayout());
+headerPanel.add(tfLocation, BorderLayout.CENTER);
+add(headerPanel, BorderLayout.NORTH);
 
-JPanel centerPanel = new JPanel();                                                
-centerPanel.setLayout( new BorderLayout());                                        
-JScrollPane scrollPane = new JScrollPane();                                        
-scrollPane.getViewport().add(tblEntries);                                        
-scrollPane.getViewport().setBackground(Color.white);                            
-centerPanel.add(scrollPane, BorderLayout.CENTER);                                
-centerPanel.setBorder( new EmptyBorder(8,8,8,8));                                
-add(centerPanel, BorderLayout.CENTER);                                            
-
-
+JPanel centerPanel = new JPanel();
+centerPanel.setLayout( new BorderLayout());
+JScrollPane scrollPane = new JScrollPane();
+scrollPane.getViewport().add(tblEntries);
+scrollPane.getViewport().setBackground(Color.white);
+centerPanel.add(scrollPane, BorderLayout.CENTER);
+centerPanel.setBorder( new EmptyBorder(8,8,8,8));
+add(centerPanel, BorderLayout.CENTER);
 ```
-
 
 
 So, what is left to do?
