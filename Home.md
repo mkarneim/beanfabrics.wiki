@@ -287,7 +287,7 @@ You can configure the visible table structure by calling _addColumn(Path pathToR
 
 This sample shows how to create a Master-Detail-View with a table as the master view and a text area as the detail view. The text area shows some information about the row that is selected in the table.
 
-<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/EmailBrowserFrame.png" alt="---!!!--- TODO include EmailBrowserFrame.png ---!!!---" width="600"/>
+<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/EmailBrowserFrame.png" alt="---!!!--- TODO include EmailBrowserFrame.png ---!!!---" />
 
 
 ```java
