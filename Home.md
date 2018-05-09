@@ -187,7 +187,7 @@ modelProvider.setPresentationModel(rootModel);
 
 This sample shows how to create a table and a corresponding presentation model.
 
-<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/ContactBrowserDialog.png" alt="---!!!--- TODO include ContactBrowserDialog.png ---!!!---" width="600"/>
+<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/ContactBrowserDialog.png" alt="---!!!--- TODO include ContactBrowserDialog.png ---!!!---" />
 
 
 ```java
