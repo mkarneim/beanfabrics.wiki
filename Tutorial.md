@@ -445,6 +445,6 @@ Here is a list of all self-made classes of this sample application:
 * _[[Quickstart_DirectoryViewerPanel|DirectoryViewerPanel]]_
 * _[[Quickstart_DirectoryViewer| DirectoryViewer]]_
 
-# See also  
+## See also  
 * For further information about the Beanfabrics framework please read the [[overview|home]].
 * For sample code please see the [[examples]] .
