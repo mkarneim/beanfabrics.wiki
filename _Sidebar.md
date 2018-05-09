@@ -1,4 +1,4 @@
-[[Home|Overview / Home]]
+[[Overview / Home|Home]]
 
 [[Tutorial]]
 
