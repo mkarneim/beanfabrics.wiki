@@ -81,7 +81,7 @@ Let's go into detail and start with the _FilePM_.
 
 ### FilePM
 
-The _[[Quickstart_FilePM|FilePM]]_ is a custom PM component representing a _File_. In our application it is used as the model for a _table row_ (see [[#Description of the sample application|screenshot]] above). It has the properties "filename", "fileicon" and "filesize".
+The _[[Quickstart_FilePM|FilePM]]_ is a custom PM component representing a _File_. In our application it is used as the model for a _table row_ (see [screenshot](#topic-the-directory-viewer) above). It has the properties "filename", "fileicon" and "filesize".
 
 Creating this class and adding properties is as easy as this:
 
