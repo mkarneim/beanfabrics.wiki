@@ -20,7 +20,7 @@ This is a component that lists the contents of a directory.
 
 This screenshot shows the final component how it looks like on Mac OS X.
 
-<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/DirectoryViewer.png" alt="---!!!--- TODO include FileBrowserDialog01.png ---!!!---" />
+<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/DirectoryViewer.png" alt="---!!!--- TODO include DirectoryViewer.png ---!!!---" />
 
 This simple user interface consists of a textfield and a table component.
 * The textfield shows the path to a directory.
