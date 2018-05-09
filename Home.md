@@ -5,7 +5,7 @@
 
 ## Requirements
 
-To compile and run programs with Beanfabrics you need  [Java 7 (or a higher version)](http://java.com/download/index.jsp) and the [Beanfabrics library](http://www.beanfabrics.org/pub/download) in the classpath.
+To compile and run programs with Beanfabrics you need  [Java 7 (or a higher version)](http://java.com/download/index.jsp) and the [Beanfabrics library](https://github.com/mkarneim/beanfabrics) in the classpath.
 
 ## What are the main features of Beanfabrics?
 
