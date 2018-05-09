@@ -45,6 +45,8 @@ The Presentation Model lays as a link layer between the presentation tier and th
 
 A PM component's job is to map the application data to its presentational form, as well as to handle the user input. It performs input [[validation]] and and is responsible for calling functions of the application tier. Each PM component encapsulates a specific detail of the application state. This includes application data, a validation state and - depending on the type - other typical attributes like "editable" and "mandatory". It provides methods for accessing, converting, formatting, and validating it's content. It informs listeners about state changes by firing events like the [PropertyChangeEvent](https://docs.oracle.com/javase/7/docs/api/index.html?java/beans/PropertyChangeEvent.html)s or other. By implementing the [PresentationModel](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/model/PresentationModel.html) any class can become a PM component and can be combined with others to form a complex presentation model.
 
+<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/PresentationModelComponents.png" alt="PresentationModelComponents.png" width="600"/>
+
 Beanfabrics comes with a set of prefabricated PM components. Some examples of PM components:
 * the [TextPM](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/model/TextPM.html) holds String data
 * the [IntegerPM](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/model/IntegerPM.html) holds an integer value with conversions to int, long, BigInteger, etc
