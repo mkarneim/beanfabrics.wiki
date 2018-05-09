@@ -11,7 +11,7 @@ You will learn
 
 ## Requirements
 
-To use the Beanfabrics framework you should have a good knowledge of Java programming and basic knowledge of the [Java Desktop technology](http://java.sun.com/javase/technologies/desktop/) (Swing). It is also helpful being familiar with the [MVC pattern](http://en.wikipedia.org/wiki/Model_View_Controller). To compile and run programs you need  [Java 5 (or a higher version)](http://java.com/download/index.jsp) and the Beanfabrics library in the classpath. Additionally, it will help (but is not a requirement) that you use an integrated development environment (IDE) like [Eclipse](http://www.eclipse.org) (or [NetBeans](http://www.netbeans.org)) with a [[GUI-Designer]].
+To use the Beanfabrics framework you should have a good knowledge of Java programming and basic knowledge of the [Java Desktop technology](http://java.sun.com/javase/technologies/desktop/) (Swing). It is also helpful being familiar with the [MVC pattern](http://en.wikipedia.org/wiki/Model_View_Controller). To compile and run programs you need  [Java 7 (or a higher version)](http://java.com/download/index.jsp) and the Beanfabrics library in the classpath. Additionally, it will help (but is not a requirement) that you use an integrated development environment (IDE) like [Eclipse](http://www.eclipse.org) (or [NetBeans](http://www.netbeans.org)) with a [[GUI-Designer]].
 
 ## Topic: The Directory Viewer
 
