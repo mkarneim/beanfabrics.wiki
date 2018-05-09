@@ -39,7 +39,7 @@ Examples of view components:
 * the [BnTextField](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/swing/BnTextField.html) mediates between a JTextField and an [ITextPM](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/model/ITextPM.html)
 * the [BnComboBox](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/swing/BnComboBox.html) mediates between a JComboBox and an [ITextPM](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/model/ITextPM.html) with [Options](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/model/Options.html)
 * the [BnButton](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/swing/BnButton.html) mediates between a JButton and an [OperationPM](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/model/OperationPM.html)
-* the [BnTable](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/swing/table/BnTable.html) mediaates between a JTable an a [IListPM](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/model/IListPM.html)
+* the [BnTable](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/swing/table/BnTable.html) mediates between a JTable an a [IListPM](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/model/IListPM.html)
 
 ### The Presentation Model (PM)
 
