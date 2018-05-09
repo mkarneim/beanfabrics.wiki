@@ -97,8 +97,8 @@ public class HelloWorld {
         TextPM mytext = new TextPM();
         mytext.setText("Hello, world!");
 
-        // Define the binding between view and presentation model                                           
-        textfield.setPresentationModel(mytext); // <- this binds the textfield statically to the model  
+        // Define the binding between view and presentation model
+        textfield.setPresentationModel(mytext); 
 
         // Show GUI
         dlg.addWindowListener(new WindowAdapter() {
@@ -125,7 +125,7 @@ In the class above the GUI compontent (textfield) is _statically_ bound to a pre
 
 ```java
 // Define the binding between view and presentation model                                           
-textfield.setPresentationModel(mytext); // <- this binds the textfield statically to the model  
+textfield.setPresentationModel(mytext); 
 
 
 ```
@@ -140,8 +140,8 @@ Alternatively, you can bind the textfield _dynamically_ to it's presentation mod
 ModelProvider modelProvider = new ModelProvider();                  
 
 //Define the binding between view and presentation model               
-textfield.setModelProvider(modelProvider); // <- this and ...         
-textfield.setPath(new Path("this")); // <- ... this binds the textfield dynamically to the model
+textfield.setModelProvider(modelProvider); 
+textfield.setPath(new Path("this")); 
 
 // Make the model available now                                       
 modelProvider.setPresentationModel(mytext);                         
@@ -176,8 +176,8 @@ rootModel.message.setText("Hello, world!");
 ModelProvider modelProvider = new ModelProvider();
 
 //Define the binding between view and presentation model               
-textfield.setModelProvider(modelProvider); // <- this and ...         
-textfield.setPath(new Path("this.message")); // <- ... this binds the textfield dynamically to the model
+textfield.setModelProvider(modelProvider);
+textfield.setPath(new Path("this.message"));
 
 // Make the model available now                                       
 modelProvider.setPresentationModel(rootModel);
@@ -361,12 +361,15 @@ public class EmailBrowserFrame extends JFrame {
 
         // Bind GUI to model
         EmailBrowserPM model = new EmailBrowserPM();
+        // This is a mediator between GUI and model
+        ModelProvider provider = new ModelProvider(); 
+        // This loads the model into the provider
+        provider.setPresentationModel(model); 
 
-        ModelProvider provider = new ModelProvider(); // <- this is a mediator between GUI and model
-        provider.setPresentationModel(model); // <- loads the model into the provider
-
-        table.setModelProvider(provider); // <- binds the table to the provider
-        table.setPath( new Path("this")); // <- bind the table to the model relative to the provider's root node
+        // This binds the table to the provider
+        table.setModelProvider(provider); 
+        // This bind the table to the model relative to the provider's root node
+        table.setPath( new Path("this")); 
         table.addColumn( new BnColumn( new Path("from"),"From"));
         table.addColumn( new BnColumn( new Path("subject"),"Subject"));
         table.addColumn( new BnColumn( new Path("receivedDate"),"Received"));
@@ -388,9 +391,13 @@ public class EmailBrowserFrame extends JFrame {
         }
 
         public void loadData() {
-            add( new EmailPM("donald@disney.com", "Happy Birthday!", new Date(), "Hi dude,\nI wish you a happy birthday!"));
-            add( new EmailPM("mickey@disney.com", "Invitation to your birthday party", new Date(), "Hello my friend,\nI'm sorry I can't make it to your party."));
-            add( new EmailPM("invoice@shopping.xyz", "Invoice No 324321", new Date(), "Dear customer,\nThank your for your order.\nEnclosed you find the invoice."));
+            add( new EmailPM("donald@disney.com", "Happy Birthday!", 
+                 new Date(), "Hi dude,\nI wish you a happy birthday!"));
+            add( new EmailPM("mickey@disney.com", "Invitation to your birthday party", 
+                 new Date(), "Hello my friend,\nI'm sorry I can't make it to your party."));
+            add( new EmailPM("invoice@shopping.xyz", "Invoice No 324321", 
+                 new Date(), 
+                 "Dear customer,\nThank your for your order.\nEnclosed you find the invoice."));
         }
 
         @OnChange // <- adds this method as a change event handler to this object
@@ -409,7 +416,9 @@ public class EmailBrowserFrame extends JFrame {
         public EmailPM(String aFrom, String aSubject, Date aReceivedDate, String aContent) {
             from.setText(aFrom);
             subject.setText(aSubject);
-            receivedDate.setFormat( DateFormat.getDateTimeInstance(DateFormat.MEDIUM, DateFormat.SHORT));
+            receivedDate.setFormat( DateFormat.getDateTimeInstance(
+              DateFormat.MEDIUM, DateFormat.SHORT
+            ));
             receivedDate.setDate( aReceivedDate);
             content.setText(aContent);
             PMManager.setup(this);
@@ -498,7 +507,9 @@ public class EmailComposerDialog extends JDialog {
         BnButton btnSend = new BnButton(provider);
         btnSend.setText("Send");
 
-        JPanel panel = new JPanel( new MigLayout("", "[fill][grow,fill]", "[][][grow,fill][]"));
+        JPanel panel = new JPanel( 
+          new MigLayout("", "[fill][grow,fill]", "[][][grow,fill][]")
+        );
         panel.add( new JLabel("Recipients"));
         panel.add(tfRecipients, "wrap");
         panel.add( new JLabel("Subject"));
@@ -528,14 +539,16 @@ public class EmailComposerDialog extends JDialog {
             PMManager.setup(this);
         }
 
-        @Operation // <- adds this method as a execution method to the "send" operation
+        // This adds this method as a execution method to the "send" operation
+        @Operation 
         public void send() {
             // TODO replace dummy impl. with the real thing
             System.out.println("Sending email to: "+recipients.getText());
             System.out.println("Subject: "+subject.getText());
             System.out.println("Content: "+content.getText());
         }
-        @Validation(path="send") // <- adds this method as validation rule to the "send" operation
+        // This adds this method as validation rule to the "send" operation
+        @Validation(path="send") 
         boolean canSend() {
             return isValid();
         }
