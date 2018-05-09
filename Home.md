@@ -18,8 +18,6 @@ Beanfabrics
 * has a mechanism for binding visual components dynamically to specific nodes of the presentation model
 * is supported by some [[GUI-Designer]] tools.
 
-The [Beanfabrics presentation slides](http://code.google.com/p/beanfabrics/wiki/Slides) provide an overview of Beanfabrics features and concepts.
-
 ## How does it work?
 
 Using Beanfabrics in an application architecture leads to the division of the **presentation tier** into two separate layers: the _presentation view_ and the _presentation model_:
