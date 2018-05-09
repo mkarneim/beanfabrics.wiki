@@ -31,9 +31,10 @@ A View component is a mediator between a set of visual component (e.g. a Swing [
 
 Beanfabrics includes a simple framework for creating custom view components from scratch or by combination of existing ones. The package [org.beanfabrics.swing](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?index.html?org/beanfabrics/swing/package-summary.html) provides a palette of basic view components for nearly all Swing components. And [org.beanfabrics.swt](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/swt/package-summary.html) is an experimental package with a small set of view components for SWT controls.
 
+Examples of view components:
+
 <img src="http://mkarneim.github.io/beanfabrics-javadocs/images/PresentationViewComponents.png" alt="PresentationViewComponents.png" width="600"/>
 
-Examples of view components:
 * the [BnTextField](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/swing/BnTextField.html) mediates between a JTextField and an [ITextPM](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/model/ITextPM.html)
 * the [BnComboBox](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/swing/BnComboBox.html) mediates between a JComboBox and an [ITextPM](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/model/ITextPM.html) with [Options](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/model/Options.html)
 * the [BnButton](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/swing/BnButton.html) mediates between a JButton and an [OperationPM](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/model/OperationPM.html)
@@ -45,9 +46,10 @@ The Presentation Model lays as a link layer between the presentation tier and th
 
 A PM component's job is to map the application data to its presentational form, as well as to handle the user input. It performs input [[validation]] and and is responsible for calling functions of the application tier. Each PM component encapsulates a specific detail of the application state. This includes application data, a validation state and - depending on the type - other typical attributes like "editable" and "mandatory". It provides methods for accessing, converting, formatting, and validating it's content. It informs listeners about state changes by firing events like the [PropertyChangeEvent](https://docs.oracle.com/javase/7/docs/api/index.html?java/beans/PropertyChangeEvent.html)s or other. By implementing the [PresentationModel](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/model/PresentationModel.html) any class can become a PM component and can be combined with others to form a complex presentation model.
 
+Beanfabrics comes with a set of prefabricated PM components. Some examples of PM components:
+
 <img src="http://mkarneim.github.io/beanfabrics-javadocs/images/PresentationModelComponents.png" alt="PresentationModelComponents.png" width="600"/>
 
-Beanfabrics comes with a set of prefabricated PM components. Some examples of PM components:
 * the [TextPM](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/model/TextPM.html) holds String data
 * the [IntegerPM](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/model/IntegerPM.html) holds an integer value with conversions to int, long, BigInteger, etc
 * the [DatePM](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/model/DatePM.html) holds a Java Date
