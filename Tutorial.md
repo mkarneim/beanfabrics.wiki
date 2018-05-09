@@ -57,7 +57,7 @@ Now we know where the data comes from. Let's proceed to the next layer that uses
 
 The **presentation model** (PM) is a composition of [[presentation model component]]s. It translates parts of the application model to its presentational form and handles user input events by invoking methods on the application model or other services.
 
-As mentioned in the [[overview]] a PM component is a JavaBean that encapsules a specific detail of the application state. This includes some value, for example a simple text, as well as a validation state and - depending on the type - other typical attributes like "editable" and "mandatory". It provides methods for accessing, converting, formatting, and validating the content. It informs listeners about state changes and is implementing the [PresentationModel](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/model/PresentationModel.html) interface.
+As mentioned in the [[overview|Home]] a PM component is a JavaBean that encapsules a specific detail of the application state. This includes some value, for example a simple text, as well as a validation state and - depending on the type - other typical attributes like "editable" and "mandatory". It provides methods for accessing, converting, formatting, and validating the content. It informs listeners about state changes and is implementing the [PresentationModel](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/model/PresentationModel.html) interface.
 
 In this section we create the PM for the _DirectoryViewer_.
 
