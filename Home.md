@@ -31,6 +31,8 @@ A View component is a mediator between a set of visual component (e.g. a Swing [
 
 Beanfabrics includes a simple framework for creating custom view components from scratch or by combination of existing ones. The package [org.beanfabrics.swing](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?index.html?org/beanfabrics/swing/package-summary.html) provides a palette of basic view components for nearly all Swing components. And [org.beanfabrics.swt](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/swt/package-summary.html) is an experimental package with a small set of view components for SWT controls.
 
+<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/PresentationViewComponents.png" alt="PresentationViewComponents.png" width="600"/>
+
 Examples of view components:
 * the [BnTextField](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/swing/BnTextField.html) mediates between a JTextField and an [ITextPM](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/model/ITextPM.html)
 * the [BnComboBox](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/swing/BnComboBox.html) mediates between a JComboBox and an [ITextPM](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/model/ITextPM.html) with [Options](http://mkarneim.github.io/beanfabrics-javadocs/current/org/beanfabrics/model/Options.html)
