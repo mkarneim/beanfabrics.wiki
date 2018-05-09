@@ -603,7 +603,7 @@ Of course you also can add custom valudation rules to any model. The rules are e
 
 To add a custom validation rule you can either
 * call _aModel.getValidator().add( newRule)_ with _newRule_ conforming to the [ValidationRule](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/validation/ValidationRule.html) interface
-* or use the _@Validation_ annotation (aka tag).
+* or use the _@Validation_ annotation.
 
 By tagging any _boolean_ method with _@Validation_ you instruct Beanfabrics to add it as a validation rule to the model, whereby returning "false" means that the model is invalid.
 
