@@ -64,7 +64,7 @@ Beanfabrics comes with a set of prefabricated PM components.
 
 # Feature Demos 
 
-The following section shows some small examples that demonstrate Beanfabrics features in action.
+The following section contains some small examples that demonstrate Beanfabrics features in action.
 
 ## A Hello world program
 
