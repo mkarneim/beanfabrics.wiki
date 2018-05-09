@@ -8,7 +8,7 @@ Any PM component can be configured with a set of validation rules. These rules a
 
 Validation rules can be defined
 1. by [Using the @Validation annotation](#using-the-@validation-annotation)
-1. or by [Using the Validator API](#using-the-validator-api]]
+1. or by [Using the Validator API](#using-the-validator-api)
 
 ### Using the @Validation annotation 
 
