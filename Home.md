@@ -58,7 +58,7 @@ Beanfabrics comes with a set of prefabricated PM components.
 * the [IListPM](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/model/ListPM.html) is a dynamic sequence of other PM components
 * the [MapPM](http://mkarneim.github.io/beanfabrics-javadocs/current/index.html?org/beanfabrics/model/MapPM.html) is a dynamic dictionary that maps custom key objects to PM components
 
-<div style="min-height:50px;">
+<div style="min-height:250px;">
 
 </div>
 
