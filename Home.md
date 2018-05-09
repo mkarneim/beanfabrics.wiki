@@ -64,7 +64,7 @@ The following section shows some small samples with Beanfabrics features in acti
 
 This is the Beanfabrics "Hello world" program. It demonstrates the cooperation of the presentation view and the presentation model.
 
-<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/Helloworld.png" alt="---!!!--- TODO include Helloworld.png ---!!!---" width="600"/>
+<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/Helloworld.png" alt="---!!!--- TODO include Helloworld.png ---!!!---" />
 
 
 ```java
