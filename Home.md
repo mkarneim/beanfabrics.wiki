@@ -124,10 +124,8 @@ In the class above the GUI compontent (textfield) is _statically_ bound to a pre
 
 
 ```java
-// Define the binding between view and presentation model                                           
+// Define the binding between view and presentation model
 textfield.setPresentationModel(mytext); 
-
-
 ```
 
 
