@@ -20,7 +20,7 @@ Beanfabrics
 
 Using Beanfabrics in an application architecture leads to the division of the **presentation tier** into two separate layers: the _presentation view_ and the _presentation model_:
 
-<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/Multi-tier-architecture.png" alt="---!!!--- TODO include Multi-tier-architecture.png ---!!!---" width="600"/>
+<img src="http://mkarneim.github.io/beanfabrics-javadocs/images/Multi-tier-architecture.png" width="600"/>
 
 These layers have the following responsibilities:
 
